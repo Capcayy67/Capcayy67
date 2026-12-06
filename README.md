@@ -1,6 +1,7 @@
-# Hello, I'm Capcayy.
 
-I'm a 12th-grade Computer and Network Engineering student interested in technology, networking, and software development.
+# Hello, I'm Caca!
+
+I'm a 12th-grade Computer and Network Engineering student with an interest in technology, networking, and software development.
 
 I enjoy exploring new technologies, building projects, and continuously developing my technical skills.
 
@@ -14,8 +15,9 @@ I enjoy exploring new technologies, building projects, and continuously developi
 ### Technologies
 MikroTik · Cisco · Huawei · Linux · Proxmox
 
-### My
-TikTok: [@zkccy16y](https://www.tiktok.com/@zkccy16y)
+### Connect with Me
+
+[![TikTok](https://img.shields.io/badge/TikTok-zkccy__16y-1877F2?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@zkccy_16y)
 
 ---
 
