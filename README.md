@@ -1,42 +1,22 @@
-# Hey there!
+# Hey, I'm Caca!
 
-I'm a tech enthusiast who enjoys exploring, learning, and building things just for fun.
+I'm a **12th-grade Computer and Network Engineering student** who enjoys building, experimenting, and learning new technologies.
 
-I'm interested in networking, system administration, and software development. I enjoy experimenting with technology, discovering new things, and turning random ideas into little projects.
-
----
-
-### Tools & Tech
-
-- Networking: MikroTik, Cisco, VLAN, Routing
-- Systems: Linux, Debian, Proxmox
-- Development: HTML, CSS, JavaScript
-- Tools: VS Code, Git, GitHub
-
----
-
-### Currently Exploring
-
-- Network Engineering
+### Interests
+- Network Engineering & Infrastructure
 - Linux & System Administration
-- Virtualization and Proxmox
-- Web Development
+- C++ Backend & IoT Development
+- Frontend Web Development
+
+### Tech Stack
+- **Networking:** MikroTik, Cisco, VLAN, Routing
+- **Systems:** Linux, Debian, Proxmox
+- **Languages:** C++, JavaScript, HTML, CSS
+- **Tools:** Git, GitHub, VS Code
+
+### Currently Learning
+Network Engineering, C++ for IoT, Backend Development, and Frontend Development.
 
 ---
 
-### About Me
-
-- Just doing what I love.
-- I enjoy learning new things and experimenting.
-- Sometimes coding, sometimes configuring networks, sometimes just exploring.
-- This is my little corner of the internet.
-
----
-
-### Find Me Around
-
-- TikTok: [@zkccy16y](https://www.tiktok.com/@zkccy16y)
-
----
-
-*Made with curiosity and a little bit of fun.*
+*Learning by building, exploring by curiosity.*
