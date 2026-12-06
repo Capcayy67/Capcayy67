@@ -1,22 +1,22 @@
-# Hey, I'm Caca!
+# Hello, I'm Capcayy.
 
-I'm a **12th-grade Computer and Network Engineering student** who enjoys building, experimenting, and learning new technologies.
+I'm a 12th-grade Computer and Network Engineering student interested in technology, networking, and software development.
 
-### Interests
-- Network Engineering & Infrastructure
-- Linux & System Administration
-- C++ Backend & IoT Development
-- Frontend Web Development
+I enjoy exploring new technologies, building projects, and continuously developing my technical skills.
 
-### Tech Stack
-- **Networking:** MikroTik, Cisco, VLAN, Routing
-- **Systems:** Linux, Debian, Proxmox
-- **Languages:** C++, JavaScript, HTML, CSS
-- **Tools:** Git, GitHub, VS Code
+### Areas of Interest
+- Network Engineering
+- System Administration
+- IoT Development
+- Backend Development
+- Frontend Development
 
-### Currently Learning
-Network Engineering, C++ for IoT, Backend Development, and Frontend Development.
+### Technologies
+MikroTik · Cisco · Huawei · Linux · Proxmox
+
+### Connect
+TikTok: [@zkccy16y](https://www.tiktok.com/@zkccy16y)
 
 ---
 
-*Learning by building, exploring by curiosity.*
+*Driven by curiosity, built through exploration.*
