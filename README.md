@@ -14,7 +14,7 @@ I enjoy exploring new technologies, building projects, and continuously developi
 ### Technologies
 MikroTik · Cisco · Huawei · Linux · Proxmox
 
-### Connect
+### My
 TikTok: [@zkccy16y](https://www.tiktok.com/@zkccy16y)
 
 ---
