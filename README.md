@@ -1,5 +1,5 @@
 
-# Hello, I'm Caca!
+# Hello, I'm Capcayy!
 
 I'm a 12th-grade Computer and Network Engineering student with an interest in technology, networking, and software development.
 
